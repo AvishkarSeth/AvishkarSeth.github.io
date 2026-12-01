@@ -1,5 +1,8 @@
 # Homepage "News". Newest first; the homepage shows the first 4. `url` is optional.
 - date: "Nov 2026"
+  text: "Drone Tech Day at Macquarie with EE Group: 100+ attendees, DJI Enterprise and Agriculture drones, and live flight demos."
+  url: "/new_pages/highlights_2026.html"
+- date: "Nov 2026"
   text: "Dronergy is a finalist in the Innovation Awards at the Avalon Australian International Airshow."
   url: "/new_pages/highlights_2026.html"
 - date: "Nov 2026"
