@@ -1,4 +1,7 @@
 # Homepage "News". Newest first; the homepage shows the first 4. `url` is optional.
+- date: "Dec 2026"
+  text: "At the FSE Early Career Researcher Retreat, with talks on leadership, resilience and sharing research."
+  url: "/new_pages/highlights_2026.html"
 - date: "Nov 2026"
   text: "Drone Tech Day at Macquarie with EE Group: 100+ attendees, DJI Enterprise and Agriculture drones, and live flight demos."
   url: "/new_pages/highlights_2026.html"
