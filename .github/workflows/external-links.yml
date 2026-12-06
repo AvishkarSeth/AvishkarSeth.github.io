@@ -1,7 +1,9 @@
 name: External link check
 
 # Monthly check that outside links (papers, profiles, partner sites) still work.
-# Opens or updates one GitHub issue when something is broken.
+# Opens or updates one GitHub issue when something is broken. Links inside the site are
+# checked on every push by build.yml; --root-dir lets lychee resolve them and then skip them.
+# YouTube is excluded because it rejects automated checks (HTTP/2 errors) though the links work.
 on:
   schedule:
     - cron: "17 21 1 * *"
@@ -27,9 +29,11 @@ jobs:
         with:
           args: >-
             --no-progress --scheme https --scheme http --max-retries 2 --timeout 20
+            --root-dir "${{ github.workspace }}/_site"
             --accept 200,201,202,203,204,206,301,302,307,308,403,429,999
             --exclude "^mailto:" --exclude "ieeexplore.ieee.org" --exclude "scholar.google.com" --exclude "linkedin.com"
             --exclude "facebook.com" --exclude "instagram.com" --exclude "threads.net"
+            --exclude "youtube.com" --exclude "youtu.be"
             './_site/**/*.html'
           output: lychee/out.md
           fail: false
